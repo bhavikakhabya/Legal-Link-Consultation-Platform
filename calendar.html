@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Book Session | LegalLink</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+     <div class="bg-blobs">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2" style="background: rgba(168, 85, 247, 0.15);"></div>
+     </div>
+
+     <header>
+          <div class="container navbar">
+               <a href="index.html" class="logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-emerald)"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                         <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                    </svg>
+                    LegalLink
+               </a>
+               <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="lawyers.html">Our Lawyers</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#contact">Contact Us</a></li>
+               </ul>
+          </div>
+     </header>
+
+     <section class="container" style="padding-top: 120px; min-height: 100vh;">
+          <h2 id="dynamicHeaderDuration">Schedule 15-Min Triage</h2>
+          <p>Select a date and time to lock in your appointment with <strong id="dynamicLawyerName1">Jonathan
+                    Sterling</strong>.</p>
+
+          <div class="booking-grid">
+
+             
+               <div class="glass-card">
+                
+                    <div class="date-picker-wrap">
+                         <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Select Date:</label>
+                         <input type="date" id="datePicker">
+                    </div>
+
+                    <hr style="border: none; border-top: 1px solid var(--glass-border); margin: 2rem 0;">
+
+                    
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Your Timezone:</label>
+                    <select id="timezoneSelect" class="timezone-select">
+                         <option value="Asia/Kolkata" selected>India Standard Time (IST)</option>
+                         <option value="US/Eastern">US Eastern Time (EST)</option>
+                         <option value="Europe/London">UK GMT (London)</option>
+                    </select>
+
+                   
+                    <h4 style="margin-bottom: 1rem;">Available Slots</h4>
+                    <div class="time-slots" id="timeSlotsContainer">
+                         <div class="time-slot disabled">09:00 AM</div>
+                         <div class="time-slot disabled">09:30 AM</div>
+                         <div class="time-slot" data-time="10:00 AM">10:00 AM</div>
+                         <div class="time-slot" data-time="10:30 AM">10:30 AM</div>
+                         <div class="time-slot" data-time="11:00 AM">11:00 AM</div>
+                         <div class="time-slot" data-time="01:00 PM">01:00 PM</div>
+                         <div class="time-slot" data-time="02:30 PM">02:30 PM</div>
+                         <div class="time-slot" data-time="04:00 PM">04:00 PM</div>
+                    </div>
+               </div>
+ 
+               <div class="glass-card booking-sidebar">
+           
+                    <div class="timer-box">
+                         <h4>Hold Time Remaining</h4>
+                         <div class="timer-display" id="sessionTimer">15:00</div>
+                         <p style="font-size: 0.75rem; margin-top: 0.5rem; color: #fca5a5;">Complete checkout before
+                              timer expires.</p>
+                    </div>
+
+                    
+                    <div style="margin-bottom: 1.5rem;">
+                         <label for="bookingEmail" style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Your
+                              Email Address <span class="text-accent">*</span></label>
+                         <input type="email" id="bookingEmail" placeholder="name@example.com"
+                              style="width: 100%; padding: 0.75rem; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--glass-border); border-radius: 8px; color: white; font-family: 'Inter', sans-serif;">
+                    </div>
+
+                    <h3>Booking Summary</h3>
+                    <div class="summary-details">
+                         <div class="summary-row">
+                              <span>Advocate</span>
+                              <span id="dynamicLawyerName2">Jonathan Sterling</span>
+                         </div>
+                         <div class="summary-row" id="planRow" style="display: none;">
+                              <span>Selected Plan</span>
+                              <span id="dynamicSummaryPlan" style="font-weight: 500;">Quick Chat</span>
+                         </div>
+                         <div class="summary-row">
+                              <span>Duration</span>
+                              <span id="dynamicSummaryDuration">15 Minutes</span>
+                         </div>
+                         <div class="summary-row" style="margin-bottom: 0;">
+                              <span>Selected Time</span>
+                              <span id="selectedTimeDisplay" style="color: var(--accent-emerald);">--:--</span>
+                         </div>
+
+                         <div class="summary-total summary-row"
+                              style="border-top: 1px dashed var(--glass-border); padding-top: 1rem; margin-top: 1rem;">
+                              <span>Consultation Fee</span>
+                              <span id="dynamicSummaryPrice">$49.00</span>
+                         </div>
+                    </div>
+
+                    <button class="btn btn-primary" id="confirmBookingBtn"
+                         style="width: 100%; margin-top: 1.5rem;">Confirm & Pay $49.00</button>
+               </div>
+          </div>
+     </section>
+
+     <script src="script.js"></script>
+</body>
+
+</html>

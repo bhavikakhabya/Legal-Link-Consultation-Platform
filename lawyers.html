@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Our Lawyers | LegalLink</title>
+     <link rel="stylesheet" href="style.css">
+     <style>
+          .duration-btn {
+               transition: all 0.2s ease;
+          }
+
+          .duration-btn:hover {
+               background: rgba(255, 255, 255, 0.05);
+          }
+
+          .duration-btn.active {
+               border-color: var(--accent-emerald) !important;
+               background: rgba(16, 185, 129, 0.1) !important;
+          }
+     </style>
+</head>
+
+<body>
+      
+     <div class="bg-blobs">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2" style="background: rgba(59, 130, 246, 0.15);"></div>
+     </div>
+
+      
+     <header>
+          <div class="container navbar">
+               <a href="index.html" class="logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-emerald)"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                         <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                    </svg>
+                    LegalLink
+               </a>
+               <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="lawyers.html" class="active">Our Lawyers</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#contact">Contact Us</a></li>
+               </ul>
+          </div>
+     </header>
+
+      
+     <section class="container" style="padding-top: 120px;">
+          <h2>Find Your Advocate</h2>
+          <p>Select from our pool of highly vetted legal professionals.</p>
+
+          <div class="lawyer-grid">
+               
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="Jonathan Sterling" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>Jonathan Sterling</h3>
+                         <p class="experience">12 Years Experience • 94% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-emerald">Corporate Law</span>
+                              <span class="badge badge-blue">Mergers</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="Jonathan Sterling"
+                              data-exp="12 Yrs" data-success="94%" style="width: 100%; text-align: center;">View
+                              Profile</a>
+                    </div>
+               </div>
+
+               
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="Sarah Chen" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>Sarah Chen</h3>
+                         <p class="experience">8 Years Experience • 98% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-purple">Intellectual Property</span>
+                              <span class="badge badge-emerald">Tech Law</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="Sarah Chen" data-exp="8 Yrs"
+                              data-success="98%" style="width: 100%; text-align: center;">View Profile</a>
+                    </div>
+               </div>
+
+                
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="Marcus Johnson" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>Marcus Johnson</h3>
+                         <p class="experience">15 Years Experience • 91% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-gold">Real Estate</span>
+                              <span class="badge badge-blue">Contract Law</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="Marcus Johnson"
+                              data-exp="15 Yrs" data-success="91%" style="width: 100%; text-align: center;">View
+                              Profile</a>
+                    </div>
+               </div>
+
+                
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="Elena Rodriguez" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>Elena Rodriguez</h3>
+                         <p class="experience">10 Years Experience • 96% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-purple">Family Law</span>
+                              <span class="badge badge-emerald">Civil Litigation</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="Elena Rodriguez"
+                              data-exp="10 Yrs" data-success="96%" style="width: 100%; text-align: center;">View
+                              Profile</a>
+                    </div>
+               </div>
+
+                
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="David Kim" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>David Kim</h3>
+                         <p class="experience">6 Years Experience • 99% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-blue">Immigration</span>
+                              <span class="badge badge-gold">Startup Law</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="David Kim" data-exp="6 Yrs"
+                              data-success="99%" style="width: 100%; text-align: center;">View Profile</a>
+                    </div>
+               </div>
+
+                
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1598550874175-4d0ef436c909?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="Anita Patel" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>Anita Patel</h3>
+                         <p class="experience">14 Years Experience • 93% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-emerald">Tax Law</span>
+                              <span class="badge badge-blue">Corporate Law</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="Anita Patel" data-exp="14 Yrs"
+                              data-success="93%" style="width: 100%; text-align: center;">View Profile</a>
+                    </div>
+               </div>
+
+               
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="William Hayes" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>William Hayes</h3>
+                         <p class="experience">20 Years Experience • 89% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-purple">Criminal Defense</span>
+                              <span class="badge badge-gold">Litigation</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="William Hayes"
+                              data-exp="20 Yrs" data-success="89%" style="width: 100%; text-align: center;">View
+                              Profile</a>
+                    </div>
+               </div>
+
+              
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="Michelle Carter" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>Michelle Carter</h3>
+                         <p class="experience">9 Years Experience • 95% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-emerald">Employment Law</span>
+                              <span class="badge badge-blue">Contracts</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="Michelle Carter"
+                              data-exp="9 Yrs" data-success="95%" style="width: 100%; text-align: center;">View
+                              Profile</a>
+                    </div>
+               </div>
+
+               
+               <div class="glass-card lawyer-card">
+                    <div class="lawyer-img-wrapper">
+                         <span class="lawyer-verified">✓ Verified</span>
+                         <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=600&h=800"
+                              alt="James Wilson" class="lawyer-img">
+                    </div>
+                    <div class="lawyer-info">
+                         <h3>James Wilson</h3>
+                         <p class="experience">11 Years Experience • 92% Success Rate</p>
+                         <div class="lawyer-tags">
+                              <span class="badge badge-gold">Real Estate</span>
+                              <span class="badge badge-purple">Estate Planning</span>
+                         </div>
+                    </div>
+                    <div class="lawyer-action">
+                         <a href="#" class="btn btn-primary view-profile-btn" data-name="James Wilson" data-exp="11 Yrs"
+                              data-success="92%" style="width: 100%; text-align: center;">View Profile</a>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+      
+     <div class="modal-overlay" id="lawyerModal">
+          <div class="modal-content">
+               <button class="close-modal" id="closeModal">&times;</button>
+
+               <div class="modal-grid">
+                    
+                    <div class="modal-left">
+                         <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&q=80&w=800&h=1000"
+                              alt="Lawyer Full Image">
+                    </div>
+
+                     
+                    <div class="modal-right">
+                         <h2><span id="modalLawyerName">Jonathan Sterling</span>, <span
+                                   style="font-size: 1rem; color: #94a3b8; font-weight: 400;">JD,
+                                   LLM</span></h2>
+                         <div style="margin-bottom: 1rem;">
+                              <span class="badge badge-emerald">Corporate Law</span>
+                              <span class="badge badge-blue">Mergers & Acquisitions</span>
+                         </div>
+
+                         <p>An astute corporate strategist and legal advisor specializing in high-stakes mergers and
+                              international corporate restructuring. Dedicated to providing concise, actionable risk
+                              assessments for executives.</p>
+
+                         <div class="modal-stats">
+                              <div class="stat-item">
+                                   <h4 id="modalLawyerSuccess">94%</h4>
+                                   <p>Success Rate</p>
+                              </div>
+                              <div class="stat-item">
+                                   <h4 id="modalLawyerExp">12 Yrs</h4>
+                                   <p>Experience</p>
+                              </div>
+                         </div>
+
+                         <div style="margin-bottom: 1.5rem;">
+                              <h4 style="margin-bottom: 0.5rem;">Certifications & Languages</h4>
+                              <p style="font-size: 0.9rem; margin-bottom: 0.25rem;"><strong>Bar:</strong> New York,
+                                   California State Bar Certified</p>
+                              <p style="font-size: 0.9rem;"><strong>Languages:</strong> English, Mandarin</p>
+                         </div>
+
+                         <div class="modal-duration-selector" style="margin-bottom: 1rem;">
+                              <label style="display: block; font-weight: 500; margin-bottom: 0.5rem;">Select
+                                   Consultation Duration:</label>
+                              <div style="display: flex; gap: 0.5rem;" id="durationOptions">
+                                   <label class="duration-btn active"
+                                        style="flex: 1; text-align: center; padding: 0.5rem; border: 1px solid var(--glass-border); border-radius: 8px; cursor: pointer; transition: all 0.2s ease;">
+                                        <input type="radio" name="duration" value="15" checked style="display: none;">
+                                        <span style="display: block; font-weight: bold;">15 Min</span>
+                                        <span style="font-size: 0.8rem; color: var(--text-secondary);">$49</span>
+                                   </label>
+                                   <label class="duration-btn"
+                                        style="flex: 1; text-align: center; padding: 0.5rem; border: 1px solid var(--glass-border); border-radius: 8px; cursor: pointer; transition: all 0.2s ease;">
+                                        <input type="radio" name="duration" value="30" style="display: none;">
+                                        <span style="display: block; font-weight: bold;">30 Min <span
+                                                  style="color: var(--accent-emerald); font-size: 0.75rem;">(20%
+                                                  Off)</span></span>
+                                        <span style="font-size: 0.8rem; color: var(--text-secondary);">$78.40</span>
+                                   </label>
+                                   <label class="duration-btn"
+                                        style="flex: 1; text-align: center; padding: 0.5rem; border: 1px solid var(--glass-border); border-radius: 8px; cursor: pointer; transition: all 0.2s ease;">
+                                        <input type="radio" name="duration" value="custom" style="display: none;">
+                                        <span style="display: block; font-weight: bold;">Custom</span>
+                                        <span style="font-size: 0.8rem; color: var(--text-secondary);">Variable</span>
+                                   </label>
+                              </div>
+                         </div>
+
+                         <div id="customDurationContainer"
+                              style="display: none; opacity: 0; transition: opacity 0.3s ease;">
+                              <div id="customDurationInputWrapper" style="padding-bottom: 1rem;">
+                                   <label style="display: block; font-size: 0.875rem; margin-bottom: 0.25rem;">Enter
+                                        Minutes (Base: $49/15min):</label>
+                                   <input type="number" id="customMinutes" min="15" step="15" value="45"
+                                        style="width: 100%; padding: 0.5rem; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--glass-border); border-radius: 8px; color: white;">
+                              </div>
+                         </div>
+
+                         <div class="modal-fee">
+                              <div>
+                                   <span style="display: block; font-size: 0.875rem; color: var(--text-secondary);"
+                                        id="feeLabel">15-Minute Triage Fee</span>
+                                   <span class="fee-amount" id="modalFeeAmount">$49.00 USD</span>
+                              </div>
+                              <button class="btn btn-primary" id="modalBookBtn">Book 15-Min Session</button>
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </div>
+
+     <script src="script.js"></script>
+</body>
+
+</html>
